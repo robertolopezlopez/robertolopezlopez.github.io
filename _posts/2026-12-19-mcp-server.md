@@ -238,4 +238,4 @@ You can see the different API calls which our MCP server performs in the backgro
 
 It seems I will need a coat this weekend :-/
 
-Full code https://github.com/robertolopezlopez/mcp-weather
+[Full code](https://github.com/robertolopezlopez/mcp-weather)
