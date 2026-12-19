@@ -10,6 +10,7 @@ I am a programming enthusiast and software engineer with focus on backend, cloud
 * [Akamai CLI](https://github.com/akamai/cli) - manage and configure Akamai from the command line
 * [Terraform Akamai provider](https://github.com/akamai/terraform-provider-akamai) - infrastructure as code for Akamai
 * [agent-skills](https://github.com/robertolopezlopez/agent-skills) - reusable AI agent skills
+* [opencode-docs-RAG](https://github.com/robertolopezlopez/opencode-docs-RAG) - small RAG demo over OpenCode docs: embeddings and vector search
 * [tailscale-docker-client](https://github.com/robertolopezlopez/tailscale-docker-client) - ephemeral Tailscale SOCKS5 proxy in Docker
 
 I enjoy mechanical keyboards, science fiction books and John Carpenter movies.
